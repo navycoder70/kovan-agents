@@ -1,0 +1,2910 @@
+{
+  "summary": [
+    {
+      "goal": "fast",
+      "approved": 98,
+      "minutes": 58.9,
+      "cost": 148.5,
+      "co2": 35.3
+    },
+    {
+      "goal": "cheap",
+      "approved": 98,
+      "minutes": 77.8,
+      "cost": 101.1,
+      "co2": 22.8
+    },
+    {
+      "goal": "green",
+      "approved": 98,
+      "minutes": 72.5,
+      "cost": 113.3,
+      "co2": 18.3
+    }
+  ],
+  "cohort": 98,
+  "rows": [
+    [
+      {
+        "id": 1,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 61,
+        "cost": 160,
+        "co2": 86.8,
+        "rounds": 2
+      },
+      {
+        "id": 1,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 63,
+        "cost": 165,
+        "co2": 89.9,
+        "rounds": 2
+      },
+      {
+        "id": 1,
+        "goal": "green",
+        "approved": true,
+        "minutes": 74,
+        "cost": 202,
+        "co2": 47.6,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 2,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 86,
+        "cost": 173,
+        "co2": 35.2,
+        "rounds": 2
+      },
+      {
+        "id": 2,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 113,
+        "cost": 111,
+        "co2": 50.2,
+        "rounds": 2
+      },
+      {
+        "id": 2,
+        "goal": "green",
+        "approved": true,
+        "minutes": 86,
+        "cost": 173,
+        "co2": 35.2,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 3,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 31,
+        "cost": 176,
+        "co2": 18.4,
+        "rounds": 2
+      },
+      {
+        "id": 3,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 38,
+        "cost": 112,
+        "co2": 5.4,
+        "rounds": 2
+      },
+      {
+        "id": 3,
+        "goal": "green",
+        "approved": true,
+        "minutes": 38,
+        "cost": 112,
+        "co2": 5.4,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 4,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 61,
+        "cost": 79,
+        "co2": 8.9,
+        "rounds": 2
+      },
+      {
+        "id": 4,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 61,
+        "cost": 79,
+        "co2": 8.9,
+        "rounds": 2
+      },
+      {
+        "id": 4,
+        "goal": "green",
+        "approved": true,
+        "minutes": 61,
+        "cost": 79,
+        "co2": 8.9,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 5,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 22,
+        "cost": 76,
+        "co2": 24.8,
+        "rounds": 1
+      },
+      {
+        "id": 5,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 42,
+        "cost": 30,
+        "co2": 1.2,
+        "rounds": 1
+      },
+      {
+        "id": 5,
+        "goal": "green",
+        "approved": true,
+        "minutes": 42,
+        "cost": 30,
+        "co2": 1.2,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 6,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 32,
+        "cost": 103,
+        "co2": 41.9,
+        "rounds": 2
+      },
+      {
+        "id": 6,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 66,
+        "cost": 42,
+        "co2": 2,
+        "rounds": 2
+      },
+      {
+        "id": 6,
+        "goal": "green",
+        "approved": true,
+        "minutes": 66,
+        "cost": 42,
+        "co2": 2,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 7,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 69,
+        "cost": 138,
+        "co2": 24.7,
+        "rounds": 2
+      },
+      {
+        "id": 7,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 85,
+        "cost": 98,
+        "co2": 33.4,
+        "rounds": 2
+      },
+      {
+        "id": 7,
+        "goal": "green",
+        "approved": true,
+        "minutes": 69,
+        "cost": 138,
+        "co2": 24.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 8,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 66,
+        "cost": 220,
+        "co2": 40,
+        "rounds": 2
+      },
+      {
+        "id": 8,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 81,
+        "cost": 148,
+        "co2": 11.8,
+        "rounds": 2
+      },
+      {
+        "id": 8,
+        "goal": "green",
+        "approved": true,
+        "minutes": 81,
+        "cost": 148,
+        "co2": 11.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 9,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 25,
+        "cost": 115,
+        "co2": 11.9,
+        "rounds": 2
+      },
+      {
+        "id": 9,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 29,
+        "cost": 53,
+        "co2": 3.5,
+        "rounds": 2
+      },
+      {
+        "id": 9,
+        "goal": "green",
+        "approved": true,
+        "minutes": 29,
+        "cost": 53,
+        "co2": 3.5,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 10,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 66,
+        "cost": 183,
+        "co2": 96.2,
+        "rounds": 1
+      },
+      {
+        "id": 10,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 147,
+        "cost": 62,
+        "co2": 4.7,
+        "rounds": 1
+      },
+      {
+        "id": 10,
+        "goal": "green",
+        "approved": true,
+        "minutes": 147,
+        "cost": 62,
+        "co2": 4.7,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 11,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 79,
+        "cost": 121,
+        "co2": 12.1,
+        "rounds": 2
+      },
+      {
+        "id": 11,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 79,
+        "cost": 121,
+        "co2": 12.1,
+        "rounds": 2
+      },
+      {
+        "id": 11,
+        "goal": "green",
+        "approved": true,
+        "minutes": 79,
+        "cost": 121,
+        "co2": 12.1,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 12,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 71,
+        "cost": 152,
+        "co2": 28.3,
+        "rounds": 2
+      },
+      {
+        "id": 12,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 82,
+        "cost": 84,
+        "co2": 8.3,
+        "rounds": 2
+      },
+      {
+        "id": 12,
+        "goal": "green",
+        "approved": true,
+        "minutes": 82,
+        "cost": 84,
+        "co2": 8.3,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 13,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 60,
+        "cost": 227,
+        "co2": 34,
+        "rounds": 2
+      },
+      {
+        "id": 13,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 85,
+        "cost": 170,
+        "co2": 48.3,
+        "rounds": 2
+      },
+      {
+        "id": 13,
+        "goal": "green",
+        "approved": true,
+        "minutes": 60,
+        "cost": 227,
+        "co2": 34,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 14,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 72,
+        "cost": 101,
+        "co2": 38.3,
+        "rounds": 2
+      },
+      {
+        "id": 14,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 56,
+        "cost": 143,
+        "co2": 30.1,
+        "rounds": 2
+      },
+      {
+        "id": 14,
+        "goal": "green",
+        "approved": true,
+        "minutes": 72,
+        "cost": 101,
+        "co2": 38.3,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 15,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 45,
+        "cost": 149,
+        "co2": 26.8,
+        "rounds": 1
+      },
+      {
+        "id": 15,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 55,
+        "cost": 81,
+        "co2": 7.9,
+        "rounds": 1
+      },
+      {
+        "id": 15,
+        "goal": "green",
+        "approved": true,
+        "minutes": 55,
+        "cost": 81,
+        "co2": 7.9,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 16,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 68,
+        "cost": 182,
+        "co2": 42.8,
+        "rounds": 2
+      },
+      {
+        "id": 16,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 84,
+        "cost": 109,
+        "co2": 12.6,
+        "rounds": 2
+      },
+      {
+        "id": 16,
+        "goal": "green",
+        "approved": true,
+        "minutes": 84,
+        "cost": 109,
+        "co2": 12.6,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 17,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 73,
+        "cost": 141,
+        "co2": 28.9,
+        "rounds": 2
+      },
+      {
+        "id": 17,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 92,
+        "cost": 98,
+        "co2": 39.1,
+        "rounds": 2
+      },
+      {
+        "id": 17,
+        "goal": "green",
+        "approved": true,
+        "minutes": 73,
+        "cost": 141,
+        "co2": 28.9,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 18,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 76,
+        "cost": 153,
+        "co2": 11.3,
+        "rounds": 2
+      },
+      {
+        "id": 18,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 76,
+        "cost": 153,
+        "co2": 11.3,
+        "rounds": 2
+      },
+      {
+        "id": 18,
+        "goal": "green",
+        "approved": true,
+        "minutes": 76,
+        "cost": 168,
+        "co2": 11.2,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 19,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 74,
+        "cost": 90,
+        "co2": 11.3,
+        "rounds": 2
+      },
+      {
+        "id": 19,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 85,
+        "cost": 113,
+        "co2": 52.2,
+        "rounds": 2
+      },
+      {
+        "id": 19,
+        "goal": "green",
+        "approved": true,
+        "minutes": 60,
+        "cost": 162,
+        "co2": 38.6,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 20,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 50,
+        "cost": 152,
+        "co2": 28.6,
+        "rounds": 1
+      },
+      {
+        "id": 20,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 60,
+        "cost": 84,
+        "co2": 8.4,
+        "rounds": 1
+      },
+      {
+        "id": 20,
+        "goal": "green",
+        "approved": true,
+        "minutes": 60,
+        "cost": 84,
+        "co2": 8.4,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 21,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 82,
+        "cost": 200,
+        "co2": 47.6,
+        "rounds": 2
+      },
+      {
+        "id": 21,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 124,
+        "cost": 131,
+        "co2": 71.3,
+        "rounds": 2
+      },
+      {
+        "id": 21,
+        "goal": "green",
+        "approved": true,
+        "minutes": 82,
+        "cost": 200,
+        "co2": 47.6,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 22,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 71,
+        "cost": 140,
+        "co2": 25.7,
+        "rounds": 2
+      },
+      {
+        "id": 22,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 88,
+        "cost": 99,
+        "co2": 34.8,
+        "rounds": 2
+      },
+      {
+        "id": 22,
+        "goal": "green",
+        "approved": true,
+        "minutes": 71,
+        "cost": 140,
+        "co2": 25.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 23,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 29,
+        "cost": 170,
+        "co2": 12.9,
+        "rounds": 2
+      },
+      {
+        "id": 23,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 38,
+        "cost": 137,
+        "co2": 17.4,
+        "rounds": 2
+      },
+      {
+        "id": 23,
+        "goal": "green",
+        "approved": true,
+        "minutes": 29,
+        "cost": 170,
+        "co2": 12.9,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 24,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 70,
+        "cost": 199,
+        "co2": 46.8,
+        "rounds": 2
+      },
+      {
+        "id": 24,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 92,
+        "cost": 108,
+        "co2": 14.5,
+        "rounds": 2
+      },
+      {
+        "id": 24,
+        "goal": "green",
+        "approved": true,
+        "minutes": 87,
+        "cost": 124,
+        "co2": 13.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 25,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 60,
+        "cost": 171,
+        "co2": 35.7,
+        "rounds": 1
+      },
+      {
+        "id": 25,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 76,
+        "cost": 89,
+        "co2": 11,
+        "rounds": 1
+      },
+      {
+        "id": 25,
+        "goal": "green",
+        "approved": true,
+        "minutes": 73,
+        "cost": 100,
+        "co2": 10.5,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 26,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 98,
+        "cost": 133,
+        "co2": 53.3,
+        "rounds": 2
+      },
+      {
+        "id": 26,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 107,
+        "cost": 122,
+        "co2": 58.8,
+        "rounds": 2
+      },
+      {
+        "id": 26,
+        "goal": "green",
+        "approved": true,
+        "minutes": 98,
+        "cost": 133,
+        "co2": 53.3,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 27,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 98,
+        "cost": 224,
+        "co2": 115.7,
+        "rounds": 2
+      },
+      {
+        "id": 27,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 197,
+        "cost": 66,
+        "co2": 5.7,
+        "rounds": 2
+      },
+      {
+        "id": 27,
+        "goal": "green",
+        "approved": true,
+        "minutes": 194,
+        "cost": 83,
+        "co2": 5.6,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 28,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 25,
+        "cost": 147,
+        "co2": 30.8,
+        "rounds": 2
+      },
+      {
+        "id": 28,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 50,
+        "cost": 96,
+        "co2": 1.5,
+        "rounds": 2
+      },
+      {
+        "id": 28,
+        "goal": "green",
+        "approved": true,
+        "minutes": 50,
+        "cost": 96,
+        "co2": 1.5,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 29,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 40,
+        "cost": 83,
+        "co2": 16.1,
+        "rounds": 2
+      },
+      {
+        "id": 29,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 32,
+        "cost": 115,
+        "co2": 11.9,
+        "rounds": 2
+      },
+      {
+        "id": 29,
+        "goal": "green",
+        "approved": true,
+        "minutes": 40,
+        "cost": 83,
+        "co2": 16.1,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 30,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 27,
+        "cost": 110,
+        "co2": 12.4,
+        "rounds": 1
+      },
+      {
+        "id": 30,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 42,
+        "cost": 27,
+        "co2": 1.1,
+        "rounds": 1
+      },
+      {
+        "id": 30,
+        "goal": "green",
+        "approved": true,
+        "minutes": 42,
+        "cost": 27,
+        "co2": 1.1,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 31,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 39,
+        "cost": 110,
+        "co2": 52.2,
+        "rounds": 2
+      },
+      {
+        "id": 31,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 72,
+        "cost": 59,
+        "co2": 2.2,
+        "rounds": 2
+      },
+      {
+        "id": 31,
+        "goal": "green",
+        "approved": true,
+        "minutes": 82,
+        "cost": 41,
+        "co2": 2.5,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 32,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 92,
+        "cost": 184,
+        "co2": 42.8,
+        "rounds": 2
+      },
+      {
+        "id": 32,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 92,
+        "cost": 184,
+        "co2": 42.8,
+        "rounds": 2
+      },
+      {
+        "id": 32,
+        "goal": "green",
+        "approved": true,
+        "minutes": 92,
+        "cost": 184,
+        "co2": 42.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 33,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 23,
+        "cost": 134,
+        "co2": 27.9,
+        "rounds": 2
+      },
+      {
+        "id": 33,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 46,
+        "cost": 85,
+        "co2": 1.3,
+        "rounds": 2
+      },
+      {
+        "id": 33,
+        "goal": "green",
+        "approved": true,
+        "minutes": 46,
+        "cost": 85,
+        "co2": 1.3,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 34,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 39,
+        "cost": 78,
+        "co2": 16.7,
+        "rounds": 2
+      },
+      {
+        "id": 34,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 31,
+        "cost": 110,
+        "co2": 12.4,
+        "rounds": 2
+      },
+      {
+        "id": 34,
+        "goal": "green",
+        "approved": true,
+        "minutes": 39,
+        "cost": 78,
+        "co2": 16.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 35,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 36,
+        "cost": 100,
+        "co2": 46.9,
+        "rounds": 1
+      },
+      {
+        "id": 35,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 74,
+        "cost": 35,
+        "co2": 2.3,
+        "rounds": 1
+      },
+      {
+        "id": 35,
+        "goal": "green",
+        "approved": true,
+        "minutes": 74,
+        "cost": 35,
+        "co2": 2.3,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 36,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 60,
+        "cost": 158,
+        "co2": 32.3,
+        "rounds": 2
+      },
+      {
+        "id": 36,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 81,
+        "cost": 113,
+        "co2": 43.7,
+        "rounds": 2
+      },
+      {
+        "id": 36,
+        "goal": "green",
+        "approved": true,
+        "minutes": 60,
+        "cost": 158,
+        "co2": 32.3,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 37,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 105,
+        "cost": 122,
+        "co2": 43.7,
+        "rounds": 2
+      },
+      {
+        "id": 37,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 112,
+        "cost": 110,
+        "co2": 48.3,
+        "rounds": 2
+      },
+      {
+        "id": 37,
+        "goal": "green",
+        "approved": true,
+        "minutes": 105,
+        "cost": 122,
+        "co2": 43.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 38,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 30,
+        "cost": 169,
+        "co2": 14.7,
+        "rounds": 2
+      },
+      {
+        "id": 38,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 48,
+        "cost": 83,
+        "co2": 1.3,
+        "rounds": 2
+      },
+      {
+        "id": 38,
+        "goal": "green",
+        "approved": true,
+        "minutes": 48,
+        "cost": 83,
+        "co2": 1.3,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 39,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 70,
+        "cost": 176,
+        "co2": 45.9,
+        "rounds": 2
+      },
+      {
+        "id": 39,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 88,
+        "cost": 102,
+        "co2": 13.5,
+        "rounds": 2
+      },
+      {
+        "id": 39,
+        "goal": "green",
+        "approved": true,
+        "minutes": 88,
+        "cost": 102,
+        "co2": 13.5,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 40,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 70,
+        "cost": 178,
+        "co2": 100.7,
+        "rounds": 1
+      },
+      {
+        "id": 40,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 70,
+        "cost": 178,
+        "co2": 100.7,
+        "rounds": 1
+      },
+      {
+        "id": 40,
+        "goal": "green",
+        "approved": true,
+        "minutes": 85,
+        "cost": 202,
+        "co2": 55.2,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 41,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 51,
+        "cost": 150,
+        "co2": 30.6,
+        "rounds": 2
+      },
+      {
+        "id": 41,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 89,
+        "cost": 44,
+        "co2": 2.7,
+        "rounds": 2
+      },
+      {
+        "id": 41,
+        "goal": "green",
+        "approved": true,
+        "minutes": 89,
+        "cost": 44,
+        "co2": 2.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 42,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 54,
+        "cost": 126,
+        "co2": 14.7,
+        "rounds": 2
+      },
+      {
+        "id": 42,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 54,
+        "cost": 126,
+        "co2": 14.7,
+        "rounds": 2
+      },
+      {
+        "id": 42,
+        "goal": "green",
+        "approved": true,
+        "minutes": 54,
+        "cost": 126,
+        "co2": 14.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 43,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 35,
+        "cost": 178,
+        "co2": 46.1,
+        "rounds": 2
+      },
+      {
+        "id": 43,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 82,
+        "cost": 96,
+        "co2": 2.5,
+        "rounds": 2
+      },
+      {
+        "id": 43,
+        "goal": "green",
+        "approved": true,
+        "minutes": 72,
+        "cost": 114,
+        "co2": 2.2,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 44,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 32,
+        "cost": 58,
+        "co2": 3.9,
+        "rounds": 2
+      },
+      {
+        "id": 44,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 32,
+        "cost": 58,
+        "co2": 3.9,
+        "rounds": 2
+      },
+      {
+        "id": 44,
+        "goal": "green",
+        "approved": true,
+        "minutes": 32,
+        "cost": 58,
+        "co2": 3.9,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 45,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 48,
+        "cost": 142,
+        "co2": 27.2,
+        "rounds": 1
+      },
+      {
+        "id": 45,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 61,
+        "cost": 73,
+        "co2": 8.5,
+        "rounds": 1
+      },
+      {
+        "id": 45,
+        "goal": "green",
+        "approved": true,
+        "minutes": 58,
+        "cost": 74,
+        "co2": 8,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 46,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 104,
+        "cost": 223,
+        "co2": 65.1,
+        "rounds": 2
+      },
+      {
+        "id": 46,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 144,
+        "cost": 170,
+        "co2": 86.9,
+        "rounds": 2
+      },
+      {
+        "id": 46,
+        "goal": "green",
+        "approved": true,
+        "minutes": 104,
+        "cost": 223,
+        "co2": 65.1,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 47,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 88,
+        "cost": 177,
+        "co2": 39.6,
+        "rounds": 2
+      },
+      {
+        "id": 47,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 103,
+        "cost": 105,
+        "co2": 11.7,
+        "rounds": 2
+      },
+      {
+        "id": 47,
+        "goal": "green",
+        "approved": true,
+        "minutes": 103,
+        "cost": 105,
+        "co2": 11.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 48,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 101,
+        "cost": 168,
+        "co2": 15.7,
+        "rounds": 2
+      },
+      {
+        "id": 48,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 101,
+        "cost": 168,
+        "co2": 15.7,
+        "rounds": 2
+      },
+      {
+        "id": 48,
+        "goal": "green",
+        "approved": true,
+        "minutes": 101,
+        "cost": 168,
+        "co2": 15.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 49,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 27,
+        "cost": 49,
+        "co2": 3,
+        "rounds": 2
+      },
+      {
+        "id": 49,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 29,
+        "cost": 80,
+        "co2": 13.8,
+        "rounds": 2
+      },
+      {
+        "id": 49,
+        "goal": "green",
+        "approved": true,
+        "minutes": 23,
+        "cost": 111,
+        "co2": 10.2,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 50,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 63,
+        "cost": 170,
+        "co2": 38.6,
+        "rounds": 1
+      },
+      {
+        "id": 50,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 110,
+        "cost": 54,
+        "co2": 3.4,
+        "rounds": 1
+      },
+      {
+        "id": 50,
+        "goal": "green",
+        "approved": true,
+        "minutes": 110,
+        "cost": 54,
+        "co2": 3.4,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 51,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 43,
+        "cost": 121,
+        "co2": 57.5,
+        "rounds": 2
+      },
+      {
+        "id": 51,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 90,
+        "cost": 47,
+        "co2": 2.8,
+        "rounds": 2
+      },
+      {
+        "id": 51,
+        "goal": "green",
+        "approved": true,
+        "minutes": 90,
+        "cost": 47,
+        "co2": 2.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 52,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 114,
+        "cost": 218,
+        "co2": 56.2,
+        "rounds": 2
+      },
+      {
+        "id": 52,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 153,
+        "cost": 145,
+        "co2": 77.9,
+        "rounds": 2
+      },
+      {
+        "id": 52,
+        "goal": "green",
+        "approved": true,
+        "minutes": 114,
+        "cost": 218,
+        "co2": 56.2,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 53,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 42,
+        "cost": 203,
+        "co2": 23.8,
+        "rounds": 2
+      },
+      {
+        "id": 53,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 75,
+        "cost": 93,
+        "co2": 2.3,
+        "rounds": 2
+      },
+      {
+        "id": 53,
+        "goal": "green",
+        "approved": true,
+        "minutes": 70,
+        "cost": 106,
+        "co2": 2.1,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 54,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 24,
+        "cost": 110,
+        "co2": 12.4,
+        "rounds": 2
+      },
+      {
+        "id": 54,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 28,
+        "cost": 47,
+        "co2": 3.6,
+        "rounds": 2
+      },
+      {
+        "id": 54,
+        "goal": "green",
+        "approved": true,
+        "minutes": 28,
+        "cost": 47,
+        "co2": 3.6,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 55,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 81,
+        "cost": 233,
+        "co2": 121.5,
+        "rounds": 1
+      },
+      {
+        "id": 55,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 130,
+        "cost": 158,
+        "co2": 20.6,
+        "rounds": 1
+      },
+      {
+        "id": 55,
+        "goal": "green",
+        "approved": true,
+        "minutes": 123,
+        "cost": 172,
+        "co2": 19.6,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 56,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 53,
+        "cost": 159,
+        "co2": 27.7,
+        "rounds": 2
+      },
+      {
+        "id": 56,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 71,
+        "cost": 117,
+        "co2": 37.5,
+        "rounds": 2
+      },
+      {
+        "id": 56,
+        "goal": "green",
+        "approved": true,
+        "minutes": 53,
+        "cost": 159,
+        "co2": 27.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 57,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 78,
+        "cost": 177,
+        "co2": 32.3,
+        "rounds": 2
+      },
+      {
+        "id": 57,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 99,
+        "cost": 96,
+        "co2": 11,
+        "rounds": 2
+      },
+      {
+        "id": 57,
+        "goal": "green",
+        "approved": true,
+        "minutes": 90,
+        "cost": 108,
+        "co2": 9.5,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 58,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 25,
+        "cost": 161,
+        "co2": 10.6,
+        "rounds": 2
+      },
+      {
+        "id": 58,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 29,
+        "cost": 100,
+        "co2": 3.1,
+        "rounds": 2
+      },
+      {
+        "id": 58,
+        "goal": "green",
+        "approved": true,
+        "minutes": 29,
+        "cost": 100,
+        "co2": 3.1,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 59,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 24,
+        "cost": 115,
+        "co2": 12.9,
+        "rounds": 2
+      },
+      {
+        "id": 59,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 29,
+        "cost": 52,
+        "co2": 3.8,
+        "rounds": 2
+      },
+      {
+        "id": 59,
+        "goal": "green",
+        "approved": true,
+        "minutes": 29,
+        "cost": 52,
+        "co2": 3.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 60,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 33,
+        "cost": 118,
+        "co2": 16.9,
+        "rounds": 1
+      },
+      {
+        "id": 60,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 39,
+        "cost": 54,
+        "co2": 5,
+        "rounds": 1
+      },
+      {
+        "id": 60,
+        "goal": "green",
+        "approved": true,
+        "minutes": 39,
+        "cost": 54,
+        "co2": 5,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 61,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 59,
+        "cost": 162,
+        "co2": 83.7,
+        "rounds": 2
+      },
+      {
+        "id": 61,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 56,
+        "cost": 161,
+        "co2": 80.6,
+        "rounds": 2
+      },
+      {
+        "id": 61,
+        "goal": "green",
+        "approved": true,
+        "minutes": 71,
+        "cost": 190,
+        "co2": 45.9,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 62,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 101,
+        "cost": 207,
+        "co2": 48.6,
+        "rounds": 2
+      },
+      {
+        "id": 62,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 142,
+        "cost": 137,
+        "co2": 71.4,
+        "rounds": 2
+      },
+      {
+        "id": 62,
+        "goal": "green",
+        "approved": true,
+        "minutes": 101,
+        "cost": 207,
+        "co2": 48.6,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 63,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 28,
+        "cost": 175,
+        "co2": 12.9,
+        "rounds": 2
+      },
+      {
+        "id": 63,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 33,
+        "cost": 112,
+        "co2": 3.8,
+        "rounds": 2
+      },
+      {
+        "id": 63,
+        "goal": "green",
+        "approved": true,
+        "minutes": 33,
+        "cost": 112,
+        "co2": 3.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 64,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 31,
+        "cost": 119,
+        "co2": 17.1,
+        "rounds": 2
+      },
+      {
+        "id": 64,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 37,
+        "cost": 55,
+        "co2": 5,
+        "rounds": 2
+      },
+      {
+        "id": 64,
+        "goal": "green",
+        "approved": true,
+        "minutes": 37,
+        "cost": 55,
+        "co2": 5,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 65,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 22,
+        "cost": 79,
+        "co2": 24.8,
+        "rounds": 1
+      },
+      {
+        "id": 65,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 42,
+        "cost": 33,
+        "co2": 1.2,
+        "rounds": 1
+      },
+      {
+        "id": 65,
+        "goal": "green",
+        "approved": true,
+        "minutes": 42,
+        "cost": 33,
+        "co2": 1.2,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 66,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 45,
+        "cost": 136,
+        "co2": 24.8,
+        "rounds": 2
+      },
+      {
+        "id": 66,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 50,
+        "cost": 83,
+        "co2": 6.7,
+        "rounds": 2
+      },
+      {
+        "id": 66,
+        "goal": "green",
+        "approved": true,
+        "minutes": 54,
+        "cost": 69,
+        "co2": 7.3,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 67,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 75,
+        "cost": 158,
+        "co2": 31.6,
+        "rounds": 2
+      },
+      {
+        "id": 67,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 113,
+        "cost": 51,
+        "co2": 2.8,
+        "rounds": 2
+      },
+      {
+        "id": 67,
+        "goal": "green",
+        "approved": true,
+        "minutes": 113,
+        "cost": 51,
+        "co2": 2.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 68,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 28,
+        "cost": 140,
+        "co2": 34.7,
+        "rounds": 2
+      },
+      {
+        "id": 68,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 57,
+        "cost": 86,
+        "co2": 1.7,
+        "rounds": 2
+      },
+      {
+        "id": 68,
+        "goal": "green",
+        "approved": true,
+        "minutes": 57,
+        "cost": 86,
+        "co2": 1.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 69,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 66,
+        "cost": 100,
+        "co2": 34.5,
+        "rounds": 2
+      },
+      {
+        "id": 69,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 50,
+        "cost": 140,
+        "co2": 25.5,
+        "rounds": 2
+      },
+      {
+        "id": 69,
+        "goal": "green",
+        "approved": true,
+        "minutes": 66,
+        "cost": 100,
+        "co2": 34.5,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 70,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 61,
+        "cost": 156,
+        "co2": 37.1,
+        "rounds": 1
+      },
+      {
+        "id": 70,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 106,
+        "cost": 43,
+        "co2": 3.3,
+        "rounds": 1
+      },
+      {
+        "id": 70,
+        "goal": "green",
+        "approved": true,
+        "minutes": 106,
+        "cost": 43,
+        "co2": 3.3,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 71,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 52,
+        "cost": 164,
+        "co2": 74.9,
+        "rounds": 2
+      },
+      {
+        "id": 71,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 52,
+        "cost": 164,
+        "co2": 74.9,
+        "rounds": 2
+      },
+      {
+        "id": 71,
+        "goal": "green",
+        "approved": true,
+        "minutes": 63,
+        "cost": 194,
+        "co2": 41.1,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 72,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 71,
+        "cost": 84,
+        "co2": 20.6,
+        "rounds": 2
+      },
+      {
+        "id": 72,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 71,
+        "cost": 84,
+        "co2": 20.6,
+        "rounds": 2
+      },
+      {
+        "id": 72,
+        "goal": "green",
+        "approved": true,
+        "minutes": 71,
+        "cost": 84,
+        "co2": 20.6,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 73,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 63,
+        "cost": 163,
+        "co2": 9.5,
+        "rounds": 2
+      },
+      {
+        "id": 73,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 90,
+        "cost": 124,
+        "co2": 2.8,
+        "rounds": 2
+      },
+      {
+        "id": 73,
+        "goal": "green",
+        "approved": true,
+        "minutes": 90,
+        "cost": 124,
+        "co2": 2.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 74,
+        "goal": "fast",
+        "approved": false,
+        "rounds": 2
+      },
+      {
+        "id": 74,
+        "goal": "cheap",
+        "approved": false,
+        "rounds": 2
+      },
+      {
+        "id": 74,
+        "goal": "green",
+        "approved": false,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 75,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 54,
+        "cost": 142,
+        "co2": 29.4,
+        "rounds": 1
+      },
+      {
+        "id": 75,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 73,
+        "cost": 99,
+        "co2": 39.7,
+        "rounds": 1
+      },
+      {
+        "id": 75,
+        "goal": "green",
+        "approved": true,
+        "minutes": 54,
+        "cost": 142,
+        "co2": 29.4,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 76,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 48,
+        "cost": 140,
+        "co2": 26,
+        "rounds": 2
+      },
+      {
+        "id": 76,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 48,
+        "cost": 140,
+        "co2": 26,
+        "rounds": 2
+      },
+      {
+        "id": 76,
+        "goal": "green",
+        "approved": true,
+        "minutes": 48,
+        "cost": 140,
+        "co2": 26,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 77,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 81,
+        "cost": 165,
+        "co2": 35.7,
+        "rounds": 2
+      },
+      {
+        "id": 77,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 124,
+        "cost": 53,
+        "co2": 3.2,
+        "rounds": 2
+      },
+      {
+        "id": 77,
+        "goal": "green",
+        "approved": true,
+        "minutes": 124,
+        "cost": 53,
+        "co2": 3.2,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 78,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 32,
+        "cost": 112,
+        "co2": 4.3,
+        "rounds": 2
+      },
+      {
+        "id": 78,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 32,
+        "cost": 112,
+        "co2": 4.3,
+        "rounds": 2
+      },
+      {
+        "id": 78,
+        "goal": "green",
+        "approved": true,
+        "minutes": 32,
+        "cost": 112,
+        "co2": 4.3,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 79,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 66,
+        "cost": 78,
+        "co2": 9.5,
+        "rounds": 2
+      },
+      {
+        "id": 79,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 66,
+        "cost": 78,
+        "co2": 9.5,
+        "rounds": 2
+      },
+      {
+        "id": 79,
+        "goal": "green",
+        "approved": true,
+        "minutes": 66,
+        "cost": 78,
+        "co2": 9.5,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 80,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 82,
+        "cost": 202,
+        "co2": 53,
+        "rounds": 1
+      },
+      {
+        "id": 80,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 191,
+        "cost": 67,
+        "co2": 6.2,
+        "rounds": 1
+      },
+      {
+        "id": 80,
+        "goal": "green",
+        "approved": true,
+        "minutes": 146,
+        "cost": 69,
+        "co2": 4.7,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 81,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 65,
+        "cost": 180,
+        "co2": 35.7,
+        "rounds": 2
+      },
+      {
+        "id": 81,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 92,
+        "cost": 121,
+        "co2": 50.6,
+        "rounds": 2
+      },
+      {
+        "id": 81,
+        "goal": "green",
+        "approved": true,
+        "minutes": 65,
+        "cost": 180,
+        "co2": 35.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 82,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 87,
+        "cost": 175,
+        "co2": 38.1,
+        "rounds": 2
+      },
+      {
+        "id": 82,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 88,
+        "cost": 163,
+        "co2": 38.9,
+        "rounds": 2
+      },
+      {
+        "id": 82,
+        "goal": "green",
+        "approved": true,
+        "minutes": 87,
+        "cost": 175,
+        "co2": 38.1,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 83,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 78,
+        "cost": 169,
+        "co2": 38.7,
+        "rounds": 2
+      },
+      {
+        "id": 83,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 78,
+        "cost": 169,
+        "co2": 38.7,
+        "rounds": 2
+      },
+      {
+        "id": 83,
+        "goal": "green",
+        "approved": true,
+        "minutes": 78,
+        "cost": 169,
+        "co2": 38.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 84,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 49,
+        "cost": 147,
+        "co2": 29.5,
+        "rounds": 2
+      },
+      {
+        "id": 84,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 60,
+        "cost": 79,
+        "co2": 8.7,
+        "rounds": 2
+      },
+      {
+        "id": 84,
+        "goal": "green",
+        "approved": true,
+        "minutes": 60,
+        "cost": 79,
+        "co2": 8.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 85,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 45,
+        "cost": 140,
+        "co2": 25.5,
+        "rounds": 1
+      },
+      {
+        "id": 85,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 76,
+        "cost": 41,
+        "co2": 2.3,
+        "rounds": 1
+      },
+      {
+        "id": 85,
+        "goal": "green",
+        "approved": true,
+        "minutes": 76,
+        "cost": 41,
+        "co2": 2.3,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 86,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 82,
+        "cost": 195,
+        "co2": 48.7,
+        "rounds": 2
+      },
+      {
+        "id": 86,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 114,
+        "cost": 140,
+        "co2": 65.9,
+        "rounds": 2
+      },
+      {
+        "id": 86,
+        "goal": "green",
+        "approved": true,
+        "minutes": 82,
+        "cost": 195,
+        "co2": 48.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 87,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 70,
+        "cost": 135,
+        "co2": 25.7,
+        "rounds": 2
+      },
+      {
+        "id": 87,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 87,
+        "cost": 94,
+        "co2": 34.8,
+        "rounds": 2
+      },
+      {
+        "id": 87,
+        "goal": "green",
+        "approved": true,
+        "minutes": 70,
+        "cost": 135,
+        "co2": 25.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 88,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 75,
+        "cost": 251,
+        "co2": 47.1,
+        "rounds": 2
+      },
+      {
+        "id": 88,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 95,
+        "cost": 164,
+        "co2": 14.3,
+        "rounds": 2
+      },
+      {
+        "id": 88,
+        "goal": "green",
+        "approved": true,
+        "minutes": 93,
+        "cost": 176,
+        "co2": 13.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 89,
+        "goal": "fast",
+        "approved": false,
+        "rounds": 2
+      },
+      {
+        "id": 89,
+        "goal": "cheap",
+        "approved": false,
+        "rounds": 2
+      },
+      {
+        "id": 89,
+        "goal": "green",
+        "approved": false,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 90,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 69,
+        "cost": 193,
+        "co2": 41.8,
+        "rounds": 1
+      },
+      {
+        "id": 90,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 96,
+        "cost": 142,
+        "co2": 56.5,
+        "rounds": 1
+      },
+      {
+        "id": 90,
+        "goal": "green",
+        "approved": true,
+        "minutes": 69,
+        "cost": 193,
+        "co2": 41.8,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 91,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 39,
+        "cost": 116,
+        "co2": 52.2,
+        "rounds": 2
+      },
+      {
+        "id": 91,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 82,
+        "cost": 47,
+        "co2": 2.5,
+        "rounds": 2
+      },
+      {
+        "id": 91,
+        "goal": "green",
+        "approved": true,
+        "minutes": 82,
+        "cost": 47,
+        "co2": 2.5,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 92,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 74,
+        "cost": 144,
+        "co2": 30.5,
+        "rounds": 2
+      },
+      {
+        "id": 92,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 86,
+        "cost": 75,
+        "co2": 9,
+        "rounds": 2
+      },
+      {
+        "id": 92,
+        "goal": "green",
+        "approved": true,
+        "minutes": 86,
+        "cost": 75,
+        "co2": 9,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 93,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 33,
+        "cost": 107,
+        "co2": 4,
+        "rounds": 2
+      },
+      {
+        "id": 93,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 45,
+        "cost": 85,
+        "co2": 1.2,
+        "rounds": 2
+      },
+      {
+        "id": 93,
+        "goal": "green",
+        "approved": true,
+        "minutes": 45,
+        "cost": 85,
+        "co2": 1.2,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 94,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 39,
+        "cost": 56,
+        "co2": 5.2,
+        "rounds": 2
+      },
+      {
+        "id": 94,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 44,
+        "cost": 84,
+        "co2": 23.9,
+        "rounds": 2
+      },
+      {
+        "id": 94,
+        "goal": "green",
+        "approved": true,
+        "minutes": 33,
+        "cost": 120,
+        "co2": 17.7,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 95,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 43,
+        "cost": 115,
+        "co2": 58.9,
+        "rounds": 1
+      },
+      {
+        "id": 95,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 91,
+        "cost": 39,
+        "co2": 2.8,
+        "rounds": 1
+      },
+      {
+        "id": 95,
+        "goal": "green",
+        "approved": true,
+        "minutes": 91,
+        "cost": 39,
+        "co2": 2.8,
+        "rounds": 1
+      }
+    ],
+    [
+      {
+        "id": 96,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 47,
+        "cost": 142,
+        "co2": 24.8,
+        "rounds": 2
+      },
+      {
+        "id": 96,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 63,
+        "cost": 102,
+        "co2": 33.5,
+        "rounds": 2
+      },
+      {
+        "id": 96,
+        "goal": "green",
+        "approved": true,
+        "minutes": 47,
+        "cost": 142,
+        "co2": 24.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 97,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 70,
+        "cost": 148,
+        "co2": 23.8,
+        "rounds": 2
+      },
+      {
+        "id": 97,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 88,
+        "cost": 97,
+        "co2": 34.5,
+        "rounds": 2
+      },
+      {
+        "id": 97,
+        "goal": "green",
+        "approved": true,
+        "minutes": 70,
+        "cost": 148,
+        "co2": 23.8,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 98,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 35,
+        "cost": 155,
+        "co2": 42.7,
+        "rounds": 2
+      },
+      {
+        "id": 98,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 69,
+        "cost": 94,
+        "co2": 2.1,
+        "rounds": 2
+      },
+      {
+        "id": 98,
+        "goal": "green",
+        "approved": true,
+        "minutes": 69,
+        "cost": 94,
+        "co2": 2.1,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 99,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 121,
+        "cost": 140,
+        "co2": 72,
+        "rounds": 2
+      },
+      {
+        "id": 99,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 86,
+        "cost": 199,
+        "co2": 53.2,
+        "rounds": 2
+      },
+      {
+        "id": 99,
+        "goal": "green",
+        "approved": true,
+        "minutes": 121,
+        "cost": 140,
+        "co2": 72,
+        "rounds": 2
+      }
+    ],
+    [
+      {
+        "id": 100,
+        "goal": "fast",
+        "approved": true,
+        "minutes": 116,
+        "cost": 229,
+        "co2": 73.3,
+        "rounds": 1
+      },
+      {
+        "id": 100,
+        "goal": "cheap",
+        "approved": true,
+        "minutes": 164,
+        "cost": 158,
+        "co2": 99.2,
+        "rounds": 1
+      },
+      {
+        "id": 100,
+        "goal": "green",
+        "approved": true,
+        "minutes": 116,
+        "cost": 229,
+        "co2": 73.3,
+        "rounds": 1
+      }
+    ]
+  ]
+}

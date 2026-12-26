@@ -1,0 +1,26 @@
+{
+  "name": "kovan-agents",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "browser": "playwright test",
+    "preview": "vite preview",
+    "evaluate": "vite-node scripts-evaluate.ts"
+  },
+  "keywords": [],
+  "author": "Mehmet Özlü",
+  "license": "MIT",
+  "description": "Five communicating agents for island logistics",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^22.20.8",
+    "prettier": "^3.10.3",
+    "typescript": "5.8",
+    "vite": "^6.4.6",
+    "vite-node": "^3.2.4",
+    "vitest": "^3.2.7"
+  }
+}
